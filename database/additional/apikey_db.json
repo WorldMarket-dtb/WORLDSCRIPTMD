@@ -2966,7 +2966,7 @@
     }
   },
   "version": 2,
-  "updatedAt": "2026-11-29T06:54:13.876Z",
+  "updatedAt": "2026-11-29T07:04:30.384Z",
   "tokens": {
     "novamultidevice01": {
       "owner": "7333580176",
@@ -3226,11 +3226,11 @@
     },
     "worldkerenanjaywokwok": {
       "owner": "1869797810",
-      "balance": 9992950,
+      "balance": 9992940,
       "totalPurchased": 10004890,
-      "totalUsed": 11940,
+      "totalUsed": 11950,
       "createdAt": "2026-10-04T14:49:46.843Z",
-      "updatedAt": "2026-11-29T06:25:57.350Z",
+      "updatedAt": "2026-11-29T07:04:30.384Z",
       "name": "worldkerenanjaywokwok",
       "expiresAt": null,
       "previousName": "worldbwabwa1world",
