@@ -2966,7 +2966,7 @@
     }
   },
   "version": 2,
-  "updatedAt": "2026-12-10T08:59:05.051Z",
+  "updatedAt": "2026-12-10T09:28:22.890Z",
   "tokens": {
     "novamultidevice01": {
       "owner": "7333580176",
@@ -3152,7 +3152,7 @@
       "totalPurchased": 10000,
       "totalUsed": 2910,
       "createdAt": "2026-10-21T12:29:42.497Z",
-      "updatedAt": "2026-12-09T14:59:09.360Z",
+      "updatedAt": "2026-12-10T09:28:22.890Z",
       "name": "apikey_bot_gloo",
       "expiresAt": "2026-12-20T13:09:13.712Z",
       "permanent": false
@@ -3713,8 +3713,8 @@
       "used": 2
     },
     "6285134387847": {
-      "date": "2026-12-09",
-      "used": 4
+      "date": "2026-12-10",
+      "used": 1
     },
     "6283192291473": {
       "date": "2026-12-09",
