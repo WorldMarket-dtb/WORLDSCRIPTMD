@@ -2966,7 +2966,7 @@
     }
   },
   "version": 2,
-  "updatedAt": "2026-12-18T06:32:36.660Z",
+  "updatedAt": "2026-12-18T06:35:01.893Z",
   "tokens": {
     "novamultidevice01": {
       "owner": "7333580176",
@@ -3103,11 +3103,11 @@
     },
     "fall": {
       "owner": "8635758868",
-      "balance": 2705,
+      "balance": 2695,
       "totalPurchased": 4000,
-      "totalUsed": 1295,
+      "totalUsed": 1305,
       "createdAt": "2026-10-18T10:49:11.395Z",
-      "updatedAt": "2026-12-18T06:32:36.660Z",
+      "updatedAt": "2026-12-18T06:35:01.893Z",
       "name": "fall",
       "expiresAt": "2027-02-05T12:27:12.114Z",
       "permanent": false
