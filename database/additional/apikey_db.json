@@ -1019,9 +1019,9 @@
       "totalPurchased": 0,
       "totalUsed": 0,
       "expiresAt": null,
-      "freeDate": "2026-09-09",
+      "freeDate": "2026-12-27",
       "freeUsed": 1,
-      "updatedAt": "2026-09-09T12:03:27.704Z",
+      "updatedAt": "2026-12-27T06:32:11.470Z",
       "permanent": false
     },
     "6285165188862": {
@@ -2966,7 +2966,7 @@
     }
   },
   "version": 2,
-  "updatedAt": "2026-12-27T03:46:19.679Z",
+  "updatedAt": "2026-12-27T06:32:11.470Z",
   "tokens": {
     "novamultidevice01": {
       "owner": "7333580176",
