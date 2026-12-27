@@ -2966,7 +2966,7 @@
     }
   },
   "version": 2,
-  "updatedAt": "2026-12-27T06:32:11.470Z",
+  "updatedAt": "2026-12-27T12:37:49.896Z",
   "tokens": {
     "novamultidevice01": {
       "owner": "7333580176",
@@ -3070,13 +3070,13 @@
     },
     "phyrine_botz": {
       "owner": "6527610418",
-      "balance": 610,
+      "balance": 0,
       "totalPurchased": 2000,
       "totalUsed": 1390,
       "createdAt": "2026-10-15T06:53:31.360Z",
       "updatedAt": "2026-11-08T01:21:16.413Z",
       "name": "phyrine_botz",
-      "expiresAt": "2026-12-18T08:09:40.119Z",
+      "expiresAt": null,
       "permanent": false
     },
     "raxiel_store": {
@@ -3092,13 +3092,13 @@
     },
     "kyanzzoffc": {
       "owner": "7742261175",
-      "balance": 9850,
+      "balance": 0,
       "totalPurchased": 11000,
       "totalUsed": 1150,
       "createdAt": "2026-10-18T02:20:23.987Z",
       "updatedAt": "2026-11-08T16:39:01.639Z",
       "name": "kyanzzoffc",
-      "expiresAt": "2026-12-23T14:07:44.638Z",
+      "expiresAt": null,
       "permanent": false
     },
     "fall": {
@@ -3125,47 +3125,47 @@
     },
     "tokenbowok": {
       "owner": "8522635026",
-      "balance": 1580,
+      "balance": 0,
       "totalPurchased": 2000,
       "totalUsed": 420,
       "createdAt": "2026-10-18T14:20:53.924Z",
       "updatedAt": "2026-10-30T13:01:19.225Z",
       "name": "tokenbowok",
-      "expiresAt": "2026-12-17T14:28:02.841Z",
+      "expiresAt": null,
       "permanent": false,
       "previousName": "tokenputraaa"
     },
     "brillian_": {
       "owner": "6321028349",
-      "balance": 970,
+      "balance": 0,
       "totalPurchased": 1000,
       "totalUsed": 30,
       "createdAt": "2026-10-20T00:05:50.537Z",
       "updatedAt": "2026-10-21T14:08:51.773Z",
       "name": "brillian_",
-      "expiresAt": "2026-12-19T07:39:37.873Z",
+      "expiresAt": null,
       "permanent": false
     },
     "apikey_bot_gloo": {
       "owner": "8742371385",
-      "balance": 7090,
+      "balance": 0,
       "totalPurchased": 10000,
       "totalUsed": 2910,
       "createdAt": "2026-10-21T12:29:42.497Z",
       "updatedAt": "2026-12-13T13:13:44.495Z",
       "name": "apikey_bot_gloo",
-      "expiresAt": "2026-12-20T13:09:13.712Z",
+      "expiresAt": null,
       "permanent": false
     },
     "akza_27": {
       "owner": "8044848670",
-      "balance": 110000,
+      "balance": 0,
       "totalPurchased": 110000,
       "totalUsed": 0,
       "createdAt": "2026-10-22T21:44:03.405Z",
       "updatedAt": "2026-10-30T03:30:01.771Z",
       "name": "akza_27",
-      "expiresAt": "2026-12-22T06:36:31.011Z",
+      "expiresAt": null,
       "permanent": false
     },
     "yatzzofficial": {
@@ -3182,35 +3182,35 @@
     },
     "valocca": {
       "owner": "8663334673",
-      "balance": 1000,
+      "balance": 0,
       "totalPurchased": 1000,
       "totalUsed": 0,
       "createdAt": "2026-10-24T07:10:02.648Z",
       "updatedAt": "2026-10-25T08:44:53.456Z",
       "name": "valocca",
-      "expiresAt": "2026-12-23T07:22:59.766Z",
+      "expiresAt": null,
       "permanent": false
     },
     "rapikuy": {
       "owner": "8065043436",
-      "balance": 10000,
+      "balance": 0,
       "totalPurchased": 10000,
       "totalUsed": 0,
       "createdAt": "2026-10-24T14:24:20.759Z",
       "updatedAt": "2026-10-26T12:29:26.833Z",
       "name": "rapikuy",
-      "expiresAt": "2026-12-23T14:26:09.588Z",
+      "expiresAt": null,
       "permanent": false
     },
     "security_tonz": {
       "owner": "8070936855",
-      "balance": 850,
+      "balance": 0,
       "totalPurchased": 1000,
       "totalUsed": 150,
       "createdAt": "2026-10-25T11:49:09.510Z",
       "updatedAt": "2026-10-26T12:22:07.095Z",
       "name": "security_tonz",
-      "expiresAt": "2026-12-24T11:52:40.231Z",
+      "expiresAt": null,
       "permanent": false
     },
     "putz": {
@@ -3334,6 +3334,17 @@
       "createdAt": "2026-12-13T08:14:37.513Z",
       "updatedAt": "2026-12-13T08:14:37.513Z",
       "name": "lynxieedigital",
+      "expiresAt": null,
+      "permanent": false
+    },
+    "waff": {
+      "owner": "7583363219",
+      "balance": 0,
+      "totalPurchased": 0,
+      "totalUsed": 0,
+      "createdAt": "2026-12-27T12:37:49.896Z",
+      "updatedAt": "2026-12-27T12:37:49.896Z",
+      "name": "waff",
       "expiresAt": null,
       "permanent": false
     }
