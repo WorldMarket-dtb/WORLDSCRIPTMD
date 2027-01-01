@@ -2966,7 +2966,7 @@
     }
   },
   "version": 2,
-  "updatedAt": "2026-12-30T12:17:11.845Z",
+  "updatedAt": "2027-01-01T03:36:57.618Z",
   "tokens": {
     "novamultidevice01": {
       "owner": "7333580176",
@@ -3345,6 +3345,17 @@
       "createdAt": "2026-12-27T12:37:49.896Z",
       "updatedAt": "2026-12-27T12:37:49.896Z",
       "name": "waff",
+      "expiresAt": null,
+      "permanent": false
+    },
+    "hanifpakasa2010": {
+      "owner": "8156245879",
+      "balance": 0,
+      "totalPurchased": 0,
+      "totalUsed": 0,
+      "createdAt": "2027-01-01T03:36:57.618Z",
+      "updatedAt": "2027-01-01T03:36:57.618Z",
+      "name": "hanifpakasa2010",
       "expiresAt": null,
       "permanent": false
     }
